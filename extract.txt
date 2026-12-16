@@ -1,0 +1,1 @@
+Automated script instructions: Fetch interactive chart, extract exact revenue, format as JSON containing assignment and values mapped to date codes and whole-dollar integers, and publish report.json.
